@@ -24,11 +24,13 @@ Débutant en Python et en produits dérivés. Je veux comprendre le produit et l
 ## Structure du dépôt
 - `src/phoenix/` : code du pricer
 - `tests/` : tests pytest
+- `exemples/` : scripts de démonstration, un par séance
+- `figures/` : graphiques produits par les exemples
 - `docs/journal.md` : journal de bord, une entrée par séance, la plus récente en haut
 - `requirements.txt`, `pytest.ini` : dépendances et configuration des tests
 
 ## Feuille de route
-1. [ ] numpy et simulation de trajectoires
+1. [x] numpy et simulation de trajectoires
 2. [ ] Black-Scholes : call et put européens
 3. [ ] Monte Carlo, comparé à Black-Scholes
 4. [ ] Phoenix sans mémoire

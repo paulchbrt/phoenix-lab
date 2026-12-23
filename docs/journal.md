@@ -2,6 +2,23 @@
 
 Une entrée par séance, la plus récente en haut.
 
+## 2026-12-23 : simulation de trajectoires avec numpy
+
+**Fait**
+- `simuler_trajectoires` : mouvement brownien géométrique sous la probabilité risque-neutre, sans boucle Python.
+- Tests : forme, cours positifs, graine, moyenne à 3 erreurs-types, volatilité, cas limite σ = 0.
+- `exemples/jour3_simulation.py` : trois graphiques dans `figures/`.
+- Résultat sur 100 000 simulations : moyenne de 99,44 pour 99,50 en théorie, soit 1,1 erreur-type d'écart.
+
+**Décidé**
+- Paramètres indicatifs, non calibrés : S0 = 100, r = 2,5 %, q = 3 %, σ = 18 %, T = 1 an.
+- Tableau : une ligne par trajectoire, une colonne par date.
+
+**À faire**
+- Formule de Black-Scholes pour un call et un put européens.
+
+Ressenti : (à compléter)
+
 ## 2026-12-21 : mise en place du projet
 
 **Fait**
