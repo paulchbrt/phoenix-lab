@@ -26,7 +26,6 @@ Débutant en Python et en produits dérivés. Je veux comprendre le produit et l
 - `tests/` : tests pytest
 - `exemples/` : scripts de démonstration, un par séance
 - `figures/` : graphiques produits par les exemples
-- `docs/journal.md` : journal de bord, une entrée par séance, la plus récente en haut
 - `requirements.txt`, `pytest.ini` : dépendances et configuration des tests
 
 ## Feuille de route
