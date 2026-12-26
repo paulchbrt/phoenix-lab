@@ -36,4 +36,6 @@ Débutant en Python et en produits dérivés. Je veux comprendre le produit et l
 5. [ ] Phoenix avec mémoire
 6. [ ] Sensibilités (delta, gamma, vega...)
 7. [ ] Appli Streamlit
+   - Page « Comprendre », destinée aux débutants en finance, avec quatre onglets :
+     le Phoenix en bref, la méthode de pricing, les formules en LaTeX, le lexique
 8. [ ] README final
