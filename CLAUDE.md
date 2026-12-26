@@ -30,7 +30,7 @@ Débutant en Python et en produits dérivés. Je veux comprendre le produit et l
 
 ## Feuille de route
 1. [x] numpy et simulation de trajectoires
-2. [ ] Black-Scholes : call et put européens
+2. [x] Black-Scholes : call et put européens
 3. [ ] Monte Carlo, comparé à Black-Scholes
 4. [ ] Phoenix sans mémoire
 5. [ ] Phoenix avec mémoire
