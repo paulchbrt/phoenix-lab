@@ -1,0 +1,4 @@
+# Thème clair : les graphiques matplotlib ont un fond blanc.
+[theme]
+base = "light"
+primaryColor = "#2a78d6"
