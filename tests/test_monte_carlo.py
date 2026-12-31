@@ -2,8 +2,8 @@
 
 import pytest
 
-from phoenix.black_scholes import prix_call
-from phoenix.monte_carlo import prix_call_mc
+from structured_products.black_scholes import prix_call
+from structured_products.monte_carlo import prix_call_mc
 
 # Hypothèses indicatives, non calibrées sur le marché.
 PARAMETRES = dict(S0=100, K=100, T=1.0, r=0.025, q=0.03, sigma=0.18)

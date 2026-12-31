@@ -8,9 +8,9 @@ from pathlib import Path
 import pytest
 from streamlit.testing.v1 import AppTest
 
-from phoenix import donnees
-from phoenix.graphiques import nombre
-from phoenix.note_capital_garanti import participation
+from structured_products import donnees
+from structured_products.graphiques import nombre
+from structured_products.note_capital_garanti import participation
 
 APPLI = str(Path(__file__).resolve().parents[1] / "app.py")
 

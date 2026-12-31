@@ -9,7 +9,7 @@ from scipy.stats import norm
 # pytest lance ce test une fois par nom de la liste.
 @pytest.mark.parametrize(
     "nom",
-    ["phoenix", "numpy", "scipy", "pandas", "matplotlib", "yfinance", "streamlit"],
+    ["structured_products", "numpy", "scipy", "pandas", "matplotlib", "yfinance", "streamlit"],
 )
 def test_import(nom):
     importlib.import_module(nom)

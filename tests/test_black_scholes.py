@@ -3,7 +3,7 @@
 import numpy as np
 import pytest
 
-from phoenix.black_scholes import delta_call, prix_call, prix_put
+from structured_products.black_scholes import delta_call, prix_call, prix_put
 
 # Hypothèses indicatives, non calibrées sur le marché.
 MARCHE = dict(S0=100, T=1.0, r=0.025, q=0.03)

@@ -3,7 +3,7 @@
 import numpy as np
 import pytest
 
-from phoenix.simulation import simuler_trajectoires
+from structured_products.simulation import simuler_trajectoires
 
 # Hypothèses indicatives, non calibrées sur le marché.
 PARAMETRES = dict(S0=100, r=0.025, q=0.03, sigma=0.18, T=1.0, n_pas=12)

@@ -3,7 +3,7 @@
 import numpy as np
 import pytest
 
-from phoenix.note_capital_garanti import (
+from structured_products.note_capital_garanti import (
     budget_options,
     participation,
     prix_call_monnaie,
@@ -12,7 +12,7 @@ from phoenix.note_capital_garanti import (
     valeur_note,
     valeur_note_mc,
 )
-from phoenix.simulation import simuler_trajectoires
+from structured_products.simulation import simuler_trajectoires
 
 # Hypothèses indicatives, non calibrées sur le marché.
 N = 100

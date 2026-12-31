@@ -2,21 +2,21 @@
 
 import streamlit as st
 
-from phoenix.donnees import CHEMIN_CAC40, charger_cac40
-from phoenix.graphiques import (
+from structured_products.donnees import CHEMIN_CAC40, charger_cac40
+from structured_products.graphiques import (
     figure_decomposition,
     figure_participation,
     figure_remboursement,
     nombre,
 )
-from phoenix.note_capital_garanti import (
+from structured_products.note_capital_garanti import (
     budget_options,
     participation,
     prix_call_monnaie,
     prix_zero_coupon,
     valeur_note,
 )
-from phoenix.volatilite import JOURS_PAR_AN, volatilite_historique
+from structured_products.volatilite import JOURS_PAR_AN, volatilite_historique
 
 SIGMA_PAR_DEFAUT = 0.18  # Valeur ronde, utilisée si les cours sont absents.
 

@@ -3,8 +3,8 @@
 import numpy as np
 import pytest
 
-from phoenix.simulation import simuler_trajectoires
-from phoenix.volatilite import (
+from structured_products.simulation import simuler_trajectoires
+from structured_products.volatilite import (
     JOURS_PAR_AN,
     rendements_log,
     volatilite_glissante,

@@ -8,7 +8,7 @@ from pathlib import Path
 
 import streamlit as st
 
-# Pour trouver le paquet phoenix. Streamlit relance ce fichier à chaque action :
+# Pour trouver le paquet structured_products. Streamlit relance ce fichier à chaque action :
 # le test évite d'ajouter le dossier plusieurs fois.
 SOURCES = str(Path(__file__).resolve().parent / "src")
 if SOURCES not in sys.path:

@@ -10,11 +10,11 @@ from datetime import date
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(RACINE / "src"))  # Pour trouver le paquet phoenix.
+sys.path.insert(0, str(RACINE / "src"))  # Pour trouver le paquet structured_products.
 
-from phoenix.donnees import CHEMIN_CAC40, charger_cac40, telecharger_cac40
-from phoenix.graphiques import figure_participation, figure_remboursement, nombre
-from phoenix.note_capital_garanti import (
+from structured_products.donnees import CHEMIN_CAC40, charger_cac40, telecharger_cac40
+from structured_products.graphiques import figure_participation, figure_remboursement, nombre
+from structured_products.note_capital_garanti import (
     budget_options,
     participation,
     prix_call_monnaie,
@@ -22,7 +22,7 @@ from phoenix.note_capital_garanti import (
     valeur_note,
     valeur_note_mc,
 )
-from phoenix.volatilite import JOURS_PAR_AN, volatilite_historique
+from structured_products.volatilite import JOURS_PAR_AN, volatilite_historique
 
 # --- CONTRAT ------------------------------------------------------------------
 N = 100.0     # Nominal.

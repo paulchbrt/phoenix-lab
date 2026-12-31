@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from phoenix import donnees
+from structured_products import donnees
 
 
 def simuler_yahoo(monkeypatch, historique):

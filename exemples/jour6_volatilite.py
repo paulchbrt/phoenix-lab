@@ -15,11 +15,11 @@ matplotlib.use("Agg")  # Enregistre des images sans ouvrir de fenêtre.
 import matplotlib.pyplot as plt
 
 RACINE = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(RACINE / "src"))  # Pour trouver le paquet phoenix.
+sys.path.insert(0, str(RACINE / "src"))  # Pour trouver le paquet structured_products.
 
-from phoenix.black_scholes import prix_call
-from phoenix.donnees import CHEMIN_CAC40, charger_cac40, telecharger_cac40
-from phoenix.volatilite import (
+from structured_products.black_scholes import prix_call
+from structured_products.donnees import CHEMIN_CAC40, charger_cac40, telecharger_cac40
+from structured_products.volatilite import (
     JOURS_PAR_AN,
     volatilite_glissante,
     volatilite_historique,

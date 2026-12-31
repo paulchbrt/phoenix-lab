@@ -14,9 +14,9 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 RACINE = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(RACINE / "src"))  # Pour trouver le paquet phoenix.
+sys.path.insert(0, str(RACINE / "src"))  # Pour trouver le paquet structured_products.
 
-from phoenix.simulation import simuler_trajectoires
+from structured_products.simulation import simuler_trajectoires
 
 # --- HYPOTHÈSES INDICATIVES ---------------------------------------------------
 # Source : valeurs rondes choisies pour l'exercice, NON calibrées sur le marché.

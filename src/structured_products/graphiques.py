@@ -6,7 +6,7 @@ Chaque fonction renvoie une figure matplotlib, à enregistrer ou à afficher.
 import numpy as np
 from matplotlib.figure import Figure
 
-from phoenix.note_capital_garanti import (
+from structured_products.note_capital_garanti import (
     budget_options,
     participation,
     prix_zero_coupon,

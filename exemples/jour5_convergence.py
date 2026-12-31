@@ -14,10 +14,10 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 RACINE = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(RACINE / "src"))  # Pour trouver le paquet phoenix.
+sys.path.insert(0, str(RACINE / "src"))  # Pour trouver le paquet structured_products.
 
-from phoenix.black_scholes import prix_call
-from phoenix.monte_carlo import prix_call_mc
+from structured_products.black_scholes import prix_call
+from structured_products.monte_carlo import prix_call_mc
 
 # --- HYPOTHÈSES INDICATIVES ---------------------------------------------------
 # Source : valeurs rondes choisies pour l'exercice, NON calibrées sur le marché.

@@ -79,7 +79,7 @@ lancement. Sans eux, l'appli démarre avec une volatilité de 18 %.
 
 ## Structure
 
-- `src/phoenix/` : calculs (`note_capital_garanti.py`, `black_scholes.py`, `monte_carlo.py`...)
+- `src/structured_products/` : calculs (`note_capital_garanti.py`, `black_scholes.py`, `monte_carlo.py`...)
 - `app.py`, `appli/` : appli Streamlit, avec une page « Comprendre » pour débutants
 - `exemples/`, `figures/` : scripts de démonstration et graphiques
 - `tests/` : tests pytest

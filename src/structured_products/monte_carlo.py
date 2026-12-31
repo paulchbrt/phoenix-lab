@@ -12,7 +12,7 @@ from typing import NamedTuple
 
 import numpy as np
 
-from phoenix.simulation import simuler_trajectoires
+from structured_products.simulation import simuler_trajectoires
 
 # Une loi normale tombe à moins de 1,96 écart-type de sa moyenne dans 95 % des cas.
 QUANTILE_95 = 1.96

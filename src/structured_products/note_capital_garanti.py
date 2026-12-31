@@ -30,9 +30,9 @@ Paramètres communs aux fonctions
 
 import numpy as np
 
-from phoenix.black_scholes import prix_call
-from phoenix.monte_carlo import QUANTILE_95, ResultatMonteCarlo
-from phoenix.simulation import simuler_trajectoires
+from structured_products.black_scholes import prix_call
+from structured_products.monte_carlo import QUANTILE_95, ResultatMonteCarlo
+from structured_products.simulation import simuler_trajectoires
 
 # En dessous, le call est considéré comme gratuit : on ne peut pas diviser par lui.
 PRIX_CALL_MINIMAL = 1e-12
