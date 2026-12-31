@@ -1,11 +1,17 @@
 # CLAUDE.md : règles du projet phoenix-lab
 
 ## Objectif
-Construire un pricer d'autocall Phoenix sur le CAC 40 : Black-Scholes, Monte Carlo, sensibilités, appli Streamlit.
+Construire un pricer de note à capital garanti sur le CAC 40 : Black-Scholes, Monte Carlo, appli Streamlit.
+L'autocall Phoenix, produit prévu au départ, est une extension future. Le dépôt et le paquet gardent le nom `phoenix`.
 C'est un projet vitrine pour mes candidatures de stage en finance de marché : je dois pouvoir expliquer chaque résultat en entretien.
 
 ## Mon niveau
 Débutant en Python et en produits dérivés. Je veux comprendre le produit et la finance plus que la syntaxe : explique d'abord l'intuition financière, puis la formule, puis le code.
+
+## Produit
+- Nominal 100, maturité 5 ans, capital garanti à 100 % à l'échéance, marge de la banque de 2 % du nominal
+- Remboursement : N × [1 + p × max(S_T/S_0 − 1, 0)], sans plafond
+- Participation : p = (1 − exp(−rT) − m) / c, où c est le prix du call à la monnaie en fraction de S_0
 
 ## Règles
 1. **Plan d'abord** : toujours proposer un plan et attendre mon accord avant de coder.
@@ -19,12 +25,15 @@ Débutant en Python et en produits dérivés. Je veux comprendre le produit et l
 
 ## Commandes
 - Tests : `.venv/bin/python -m pytest`
+- Appli : `.venv/bin/python -m streamlit run app.py`
 - Dépendances : `.venv/bin/python -m pip install -r requirements.txt`
 
 ## Structure du dépôt
 - `src/phoenix/` : code du pricer
+- `app.py`, `appli/` : appli Streamlit (navigation, puis une page par fichier)
+- `.streamlit/config.toml` : thème de l'appli
 - `tests/` : tests pytest
-- `exemples/` : scripts de démonstration, un par séance
+- `exemples/` : scripts de démonstration, un par séance ou par produit
 - `figures/` : graphiques produits par les exemples
 - `requirements.txt`, `pytest.ini` : dépendances et configuration des tests
 
@@ -32,10 +41,14 @@ Débutant en Python et en produits dérivés. Je veux comprendre le produit et l
 1. [x] numpy et simulation de trajectoires
 2. [x] Black-Scholes : call et put européens
 3. [x] Monte Carlo, comparé à Black-Scholes
-4. [ ] Phoenix sans mémoire
-5. [ ] Phoenix avec mémoire
-6. [ ] Sensibilités (delta, gamma, vega...)
-7. [ ] Appli Streamlit
+4. [x] Volatilité historique du CAC 40
+5. [x] Note à capital garanti : pricing, tests, exemple
+6. [x] Appli Streamlit
    - Page « Comprendre », destinée aux débutants en finance, avec quatre onglets :
-     le Phoenix en bref, la méthode de pricing, les formules en LaTeX, le lexique
-8. [ ] README final
+     le produit en bref, la méthode de pricing, les formules en LaTeX, le lexique
+7. [x] README
+
+Extensions futures :
+- [ ] Sensibilités de la note (delta, gamma, vega...)
+- [ ] Phoenix sans mémoire
+- [ ] Phoenix avec mémoire
