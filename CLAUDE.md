@@ -1,8 +1,8 @@
-# CLAUDE.md : règles du projet phoenix-lab
+# CLAUDE.md : règles du projet structured-products-lab
 
 ## Objectif
 Construire un pricer de note à capital garanti sur le CAC 40 : Black-Scholes, Monte Carlo, appli Streamlit.
-L'autocall Phoenix, produit prévu au départ, est une extension future. Le dépôt et le paquet gardent le nom `phoenix`.
+La note à capital garanti est le produit principal. Les autres produits, dont l'autocall Phoenix, sont des extensions possibles.
 C'est un projet vitrine pour mes candidatures de stage en finance de marché : je dois pouvoir expliquer chaque résultat en entretien.
 
 ## Mon niveau
@@ -29,11 +29,11 @@ Débutant en Python et en produits dérivés. Je veux comprendre le produit et l
 - Dépendances : `.venv/bin/python -m pip install -r requirements.txt`
 
 ## Structure du dépôt
-- `src/phoenix/` : code du pricer
+- `src/structured_products/` : code du pricer
 - `app.py`, `appli/` : appli Streamlit (navigation, puis une page par fichier)
 - `.streamlit/config.toml` : thème de l'appli
 - `tests/` : tests pytest
-- `exemples/` : scripts de démonstration, un par séance ou par produit
+- `exemples/` : scripts de démonstration, un par thème ou par produit
 - `figures/` : graphiques produits par les exemples
 - `requirements.txt`, `pytest.ini` : dépendances et configuration des tests
 
@@ -48,7 +48,13 @@ Débutant en Python et en produits dérivés. Je veux comprendre le produit et l
      le produit en bref, la méthode de pricing, les formules en LaTeX, le lexique
 7. [x] README
 
-Extensions futures :
+Déjà fait pour les sensibilités : courbes de la participation selon r, sigma, q et T
+(`figure_participation`), et delta du call seul (`delta_call`).
+
+Extensions possibles, sans ordre de priorité :
+- [ ] Sensibilités chiffrées de la participation (effet de +1 point de volatilité, de taux...)
 - [ ] Sensibilités de la note (delta, gamma, vega...)
-- [ ] Phoenix sans mémoire
-- [ ] Phoenix avec mémoire
+- [ ] Volatilité implicite et smile
+- [ ] Risque de défaut de l'émetteur
+- [ ] Note avec plafond
+- [ ] Autocall Phoenix
