@@ -1,6 +1,6 @@
-"""Jour 5 : le prix Monte Carlo d'un call converge vers Black-Scholes.
+"""Le prix Monte Carlo d'un call converge vers Black-Scholes.
 
-Lancement : .venv/bin/python exemples/jour5_convergence.py
+Lancement : .venv/bin/python exemples/convergence_monte_carlo.py
 Le graphique est enregistré dans figures/.
 """
 
@@ -75,9 +75,9 @@ def tracer_convergence(resultats, prix_exact):
     dossier = RACINE / "figures"
     dossier.mkdir(exist_ok=True)
     figure.tight_layout()
-    figure.savefig(dossier / "jour5_convergence.png")
+    figure.savefig(dossier / "convergence_monte_carlo.png")
     plt.close(figure)
-    print("Enregistré : figures/jour5_convergence.png")
+    print("Enregistré : figures/convergence_monte_carlo.png")
 
 
 def main():

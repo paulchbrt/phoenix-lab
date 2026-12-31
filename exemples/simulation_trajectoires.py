@@ -1,6 +1,6 @@
-"""Jour 3 : trajectoires simulées, distribution de S_T et convergence.
+"""Trajectoires simulées, distribution de S_T et convergence.
 
-Lancement : .venv/bin/python exemples/jour3_simulation.py
+Lancement : .venv/bin/python exemples/simulation_trajectoires.py
 Les trois graphiques sont enregistrés dans figures/.
 """
 
@@ -22,10 +22,10 @@ from structured_products.simulation import simuler_trajectoires
 # Source : valeurs rondes choisies pour l'exercice, NON calibrées sur le marché.
 S0 = 100.0     # Indice en base 100. Changer S0 ne change que l'échelle.
 r = 0.025      # Taux sans risque. S'il monte : E[S_T] monte, actualisation plus forte.
-q = 0.03       # Dividendes. S'ils montent : E[S_T] baisse,
-               # en général défavorable au Phoenix.
+q = 0.03       # Dividendes. S'ils montent : E[S_T] baisse, le call coûte moins
+               # cher et la participation de la note monte.
 sigma = 0.18   # Volatilité constante. Si elle monte : E[S_T] inchangée mais plus de
-               # dispersion, en général défavorable au Phoenix (risque de baisse).
+               # dispersion : le call coûte plus cher, la participation baisse.
 T = 1.0        # Horizon en années.
 N_PAS = 252    # Environ un pas par jour de bourse sur un an.
 # ------------------------------------------------------------------------------
@@ -73,7 +73,7 @@ def tracer_trajectoires():
     axe.set(title="20 trajectoires simulées sous la probabilité risque-neutre",
             xlabel="Temps (années)", ylabel="Cours (base 100)")
     axe.legend(loc="upper left")
-    enregistrer(figure, "jour3_trajectoires.png")
+    enregistrer(figure, "simulation_trajectoires.png")
 
 
 def tracer_histogramme(S_T, moyenne_theorique):
@@ -86,7 +86,7 @@ def tracer_histogramme(S_T, moyenne_theorique):
     axe.set(title=f"Distribution de S_T ({nombre(N_SIMULATIONS, 0)} simulations)",
             xlabel="Cours final S_T (base 100)", ylabel="Nombre de simulations")
     axe.legend()
-    enregistrer(figure, "jour3_histogramme.png")
+    enregistrer(figure, "simulation_histogramme.png")
 
 
 def tracer_convergence(S_T, moyenne_theorique):
@@ -115,7 +115,7 @@ def tracer_convergence(S_T, moyenne_theorique):
             xlabel="Nombre de simulations (échelle logarithmique)",
             ylabel="Moyenne des S_T (base 100)")
     axe.legend()
-    enregistrer(figure, "jour3_convergence.png")
+    enregistrer(figure, "simulation_convergence.png")
 
 
 def main():

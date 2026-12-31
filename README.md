@@ -81,7 +81,11 @@ lancement. Sans eux, l'appli démarre avec une volatilité de 18 %.
 
 - `src/structured_products/` : calculs (`note_capital_garanti.py`, `black_scholes.py`, `monte_carlo.py`...)
 - `app.py`, `appli/` : appli Streamlit, avec une page « Comprendre » pour débutants
-- `exemples/`, `figures/` : scripts de démonstration et graphiques
+- `exemples/` : scripts de démonstration, dont les graphiques vont dans `figures/`
+  - `simulation_trajectoires.py` : trajectoires simulées de l'indice et loi du cours final
+  - `convergence_monte_carlo.py` : le prix Monte Carlo d'un call converge vers Black-Scholes
+  - `volatilite_cac40.py` : volatilité historique du CAC 40 et effet sur le prix d'un call
+  - `note_capital_garanti.py` : participation, valeur de la note et graphiques
 - `tests/` : tests pytest
 
 ## Extensions prévues

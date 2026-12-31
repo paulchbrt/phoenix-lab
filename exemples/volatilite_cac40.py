@@ -1,6 +1,6 @@
-"""Jour 6 : volatilité historique du CAC 40 et son effet sur le prix d'un call.
+"""Volatilité historique du CAC 40 et son effet sur le prix d'un call.
 
-Lancement : .venv/bin/python exemples/jour6_volatilite.py
+Lancement : .venv/bin/python exemples/volatilite_cac40.py
 Internet n'est nécessaire qu'au premier lancement. Pour actualiser les cours,
 supprimer data/cac40.csv et relancer. Le graphique est enregistré dans figures/.
 """
@@ -26,7 +26,7 @@ from structured_products.volatilite import (
 )
 
 # --- HYPOTHÈSES ---------------------------------------------------------------
-# Taux et dividendes : valeurs rondes du jour 5, NON calibrées sur le marché.
+# Taux et dividendes : valeurs rondes, NON calibrées sur le marché.
 T = 1.0      # Échéance en années.
 R = 0.025    # Taux sans risque. S'il monte, le call monte.
 Q = 0.03     # Dividendes. S'ils montent, le call baisse. ^FCHI est un indice de
@@ -83,9 +83,9 @@ def tracer(cours, glissante, vol_5_ans):
     dossier = RACINE / "figures"
     dossier.mkdir(exist_ok=True)
     figure.tight_layout()
-    figure.savefig(dossier / "jour6_volatilite.png")
+    figure.savefig(dossier / "volatilite_cac40.png")
     plt.close(figure)
-    print("Enregistré : figures/jour6_volatilite.png")
+    print("Enregistré : figures/volatilite_cac40.png")
 
 
 def main():
