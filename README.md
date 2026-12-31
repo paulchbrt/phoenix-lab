@@ -1,7 +1,8 @@
-# phoenix-lab
+# structured-products-lab
 
-Pricer d'une **note à capital garanti** sur le CAC 40, en Python : Black-Scholes,
-Monte Carlo et appli Streamlit.
+Comment une banque peut-elle garantir votre capital et vous verser une part de la hausse du
+CAC 40 ? Ce projet construit et price ce produit, la **note à capital garanti**, en Python :
+du modèle de Black-Scholes à une appli interactive, avec une vérification par Monte Carlo.
 
 ## Le produit
 
@@ -88,6 +89,10 @@ lancement. Sans eux, l'appli démarre avec une volatilité de 18 %.
   - `note_capital_garanti.py` : participation, valeur de la note et graphiques
 - `tests/` : tests pytest
 
-## Extensions prévues
+## Extensions possibles
 
-Sensibilités de la note, puis autocall Phoenix, le produit qui a donné son nom au dépôt.
+- Sensibilités chiffrées de la participation et de la note (delta, gamma, vega...)
+- Volatilité implicite et smile de volatilité
+- Risque de défaut de l'émetteur
+- Note à capital garanti avec plafond
+- Autocall Phoenix
